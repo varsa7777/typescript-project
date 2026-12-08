@@ -1,0 +1,19 @@
+
+{
+  "name": "typescript-project",
+  "version": "1.0.0",
+  "description": "TypeScript project with Vitest",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
